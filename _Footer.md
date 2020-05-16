@@ -1,1 +1,0 @@
-Proudly developed by maikwoehl
