@@ -15,6 +15,7 @@
 
 ```text
 Part         Value                Device               Package      Description
+------------ -------------------- -------------------- ------------ ----------------------------------
 A1           MATRIX               MATRIX               MATRIX       Matrix module
 C1..C6       100nF                C-EU025-025X050      C025-025X050 CAPACITOR, European symbol
 IC1          MEGA8-P              MEGA8-P              DIL28-3      MICROCONTROLLER
