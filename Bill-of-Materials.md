@@ -11,9 +11,11 @@ To understand my choices on the resistors, consider reading the [[Mathematics]] 
 | J1, J2    | -        | 8-pin Male Header 2.54mm |
 | J3        | -        | For design purpose       |
 | R1..R8    | -        | 100R Resistor            |
-| P1        | A-1088BS | 8x8 dot matrix           |
+| P1        | [A-1088BS](https://github.com/maikwoehl/matrix/blob/master/doc/A-1088BS.pdf) | 8x8 dot matrix           |
 
 ## Control module
+
+* Shift register: [74HC595N](https://github.com/maikwoehl/matrix/blob/master/doc/74HC595.pdf)
 
 ```text
 Part         Value                Device               Package      Description
