@@ -1,3 +1,5 @@
+To understand my choices on the resistors, consider reading the [[Mathematics]] page.
+
 ## Matrix module
 
 * Maximum Voltage (DC): 5V
