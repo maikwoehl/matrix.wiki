@@ -1,6 +1,6 @@
 In the [[Schematics|Schematics]] I have added a little bit of math to explain my choice of using 2k7 resistors for interfacing the matrix. The problem with this schematic is, that is was designed for a more powerful matrix that was not build. I have reused this PCB for interfacing an 8x8 dot matrix from TOPLITE.
 
-The basic concept for this is the relationship between the base current and the collector current of a transistor. That relationship is denoted by the _B-factor_. Look into the datasheet of [2N17711](https://github.com/maikwoehl/matrix/blob/master/doc/74HC595.pdf).
+The basic concept for this is the relationship between the base current and the collector current of a transistor. That relationship is denoted by the _B-factor_. Look into the datasheet of [2N17711](https://github.com/maikwoehl/matrix/blob/master/doc/2N1711.pdf).
 
 <p align="center">
 <img src="https://latex.codecogs.com/png.latex?%5Cdpi%7B150%7D%20%5Clarge%20I_C%20%3D%20B%20%5Ccdot%20I_B" />
